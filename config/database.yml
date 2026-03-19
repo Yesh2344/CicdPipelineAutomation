@@ -1,0 +1,5 @@
+require_relative '../config'
+
+Config.set('DATABASE_URL', 'sqlite:///db/development.db')
+Config.set('DATABASE_URL', 'sqlite:///db/test.db') if ENV['TEST_ENV']
+Config.set('DATABASE_URL', 'postgresql://user:password@host:port/dbname') if ENV['PRODUCTION_ENV']
