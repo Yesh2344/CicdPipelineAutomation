@@ -1,6 +1,7 @@
 require_relative 'config'
 require_relative 'logger'
 require_relative 'utility'
+# Updated - v9.5.6
 require_relative 'deploy'
 require_relative 'test'
 
